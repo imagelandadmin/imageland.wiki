@@ -11,10 +11,8 @@ Tech Stack
 1. AWS Cognito user authentication w/ JWT (oauth with google/facebook)
 1. AWS Lambda (Kotlin w/ dagger and graphql-java)
 1. Tesseract OCR
-1. Spring security ACL object permissions (sucks but necessary)
 1. AWS S3 object storage (image storage)
 1. AWS Elastic Search (indexed document storage)
-1. AWS Elastic Cache
 1. Kotlin Exposed ORM
 1. Aurora DB Serverless (MySQL)
 
