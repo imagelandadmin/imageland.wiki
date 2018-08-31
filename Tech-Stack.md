@@ -9,7 +9,7 @@ Tech Stack
 1. AWS S3 to host static website content
 1. AWS API Gateway
 1. AWS Cognito user authentication w/ JWT (oauth with google/facebook)
-1. AWS Lambda (Kotlin spring boot w/ gradle and graphql)
+1. AWS Lambda (Kotlin w/ dagger and graphql-java)
 1. Tesseract OCR
 1. Spring security ACL object permissions (sucks but necessary)
 1. AWS S3 object storage (image storage)
