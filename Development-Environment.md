@@ -19,9 +19,13 @@ The angular CLI handles building and running the front end. You will need to ins
 ## AWS CLI
 The AWS CLI had command line tools to interact with AWS.  Everyone should install this.  You'll need python 3 (you probably have python 2.7 on a mac).  Verify by running `python --version`.  If you need python3, install homebrew from the interwebs first and proceed with the commands below. We'll also be installing sam local here.
 ```
+brew install python3
+# the next three commands fix an error installing python3 on high sierra+
 sudo chown -R $(whoami) $(brew --prefix)/*
 sudo install -d -o $(whoami) -g admin /usr/local/Frameworks
-brew install python3
+brew link python
+cat `export PATH="$(brew --prefix python)/libexec/bin:$PATH"` >> ~/.bash_profile
+source ~/.bash_profile
 curl "https://s3.amazonaws.com/aws-cli/awscli-bundle.zip" -o "awscli-bundle.zip"
 unzip awscli-bundle.zip
 sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
