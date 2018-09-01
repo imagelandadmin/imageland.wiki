@@ -12,4 +12,4 @@ This should create a dist folder that has the minified build. Now this command c
 ```
 aws s3 cp ./dist/ui s3://dev.imageland.us --recursive --acl public-read
 ```
-There is an s3-deploy.sh script in the root of the UI folder that runs this command.
+There is an s3-deploy.sh script in the root of the UI folder that runs this command.  After upload your changes should be visible at https://dev.imageland.us
