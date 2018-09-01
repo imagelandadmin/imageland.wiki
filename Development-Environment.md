@@ -49,11 +49,11 @@ Now you should be able to launch and execute the lambda functions with the follo
 sls sam export -o template.yml
 
 # one-off request from cmd line
-sam local invoke Hello <<< "{}"
+sam local invoke Graphql <<< "{query:'{welcome}'}"
 
 # launch endpoint and hit from browser, postman, or curl
 sam local start-api
-curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://127.0.0.1:3000/hello
+curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://127.0.0.1:3000/graphql
 ```
 
 
