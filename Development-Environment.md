@@ -52,7 +52,7 @@ sls sam export -o template.yml
 sam local invoke Hello <<< "{}"
 
 # launch endpoint and hit from browser, postman, or curl
-sam local start-api -d 5858
+sam local start-api
 curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://127.0.0.1:3000/hello
 ```
 
