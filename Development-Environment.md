@@ -3,7 +3,7 @@ Here's what you need to develop on the imageland repo.
 ## Source Code
 We have a git monorepo in github.  These are some things you'll need to do in order to checkout the source code and submit changes.
 
-1. Obtain your imageland.us email address and use it to sign up for a github account.  Have the admin user add you as a collaborator.  (while you're at it join the slack channel)
+1. Obtain your imageland.us email address and use it to sign up for a github account (should should have gotten an email to confirm your personal email address). Have the admin user add you as a collaborator.  (while you're at it join the slack channel)
 1. Install sourcetree on your machine.  This is a popular (free) visual git client from Atlassian.
 1. Clone the repo by adding a new remote with this url and authenticate with your github credentials. `https://github.com/imagelandadmin/imageland.git`
 1. Create a branch off of master and make some changes. Commit and push the branch with those changes to the remote. Create a pull request to merge your branch into master.
