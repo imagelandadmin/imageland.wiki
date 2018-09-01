@@ -16,7 +16,7 @@ For working on the kotlin services, download and install IntelliJ Community Edit
 ## Angular CLI
 The angular CLI handles building and running the front end. You will need to install node.js on your machine. This comes with npm (node package manager).  NPM is similar to gradle, but for javascript.  Verify you have npm by running "npm -v" in your console.  Once that is done, use npm to install the angular CLI (command line interface) with the command "npm install -g @angular/cli". Next, install the necessary modules by switching to the UI folder and running "npm install". The angular CLI handles building and running the front-end locally. If you run "ng serve -o" inside the UI project it will run the project and open a browser pointed at the running instance. While you keep this running it will watch the project files and automatically re-build when you make changes.
 
-#Serverless
+## Serverless
 The backend services run in AWS using the serverless framework.  This framework can also run the services locally in a way that mimics how they run on AWS. To run the serverless infrastructure locally, follow this setup guide.
 
 
