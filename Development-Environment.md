@@ -27,11 +27,13 @@ brew link python3
 echo 'export PATH="$(brew --prefix python)/libexec/bin:$PATH"' >> ~/.bash_profile
 source ~/.bash_profile
 python --version
+brew postinstall python3
+which pip3
 curl "https://s3.amazonaws.com/aws-cli/awscli-bundle.zip" -o "awscli-bundle.zip"
 unzip awscli-bundle.zip
 sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
 aws --version
-pip install aws-sam-cli
+pip3 install aws-sam-cli
 sam --version
 ```
 
