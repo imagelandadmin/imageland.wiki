@@ -17,7 +17,7 @@ For working on the kotlin services, download and install IntelliJ Community Edit
 The angular CLI handles building and running the front end. You will need to install node.js on your machine. This comes with npm (node package manager).  NPM is similar to gradle, but for javascript.  Verify you have npm by running `npm -v` in your console.  Once that is done, use npm to install the angular CLI (command line interface) with the command `npm install -g @angular/cli`. Next, install the necessary modules by switching to the UI folder and running `npm install`. The angular CLI handles building and running the front-end locally. If you run `ng serve -o` inside the UI project it will run the project and open a browser pointed at the running instance. While you keep this running it will watch the project files and automatically re-build when you make changes.
 
 ## AWS CLI
-The AWS CLI had command line tools to interact with AWS.  Everyone should install this.  You'll need python 3 (you probably have python 2.7 on a mac).  Verify by running `python --version`.  If you need python3, install homebrew from the interwebs first and proceed with the commands below. We'll also be installing sam local here.
+The AWS CLI had command line tools to interact with AWS.  Everyone should install this.  You'll need python 3 (you probably have python 2.7 on a mac which is a real pain in the ass).  Verify by running `python --version`.  If you need python3, install homebrew from the interwebs first and proceed with the commands below. We'll also be installing sam local here.
 ```
 brew install python3
 # the next three commands fix an error installing python3 on high sierra+
@@ -43,6 +43,7 @@ The backend services run in AWS using the serverless framework.  This framework 
 ```
 npm install -g serverless
 npm install --save-dev serverless-sam
+sam local invoke Hello <<< "{}"
 ```
 
 
