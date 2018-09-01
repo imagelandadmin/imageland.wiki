@@ -1,0 +1,22 @@
+Here's what you need to develop on the imageland repo.
+
+## Source Code
+We have a git monorepo in github.  These are some things you'll need to do in order to checkout the source code and submit changes.
+
+1. Obtain your imageland.us email address and use it to sign up for a github account.  Have the admin user add you as a collaborator.  (while you're at it join the slack channel)
+1. Install sourcetree on your machine.  This is a popular (free) visual git client from Atlassian.
+1. Clone the repo by adding a new remote with this url and authenticate with your github credentials. https://github.com/imagelandadmin/imageland.git
+1. Create a branch off of master and make some changes. Commit and push the branch with those changes to the remote. Create a pull request to merge your branch into master.
+
+## IDE
+For working on the front-end, I recommend installing visual studio code (not to be confused with visual studio).  This is a free general-purpose, light-weight text editor.  It has plugins for most things, and is particularly good for javascript, html, css, etc. Inside the app, add it to your PATH (google it for instructions).  Then you can open a terminal, change to the directory of the imageland repo.  In there run "vscode ." and it should open the project.
+
+For working on the kotlin services, download and install IntelliJ Community Edition.  This should come packaged with most of what you need here (Java, Kotlin, and Gradle). Gradle handles building the project and pulling down dependencies.
+
+## Angular CLI
+The angular CLI handles building and running the front end. You will need to install node.js on your machine. This comes with npm (node package manager).  NPM is similar to gradle, but for javascript.  Verify you have npm by running "npm -v" in your console.  Once that is done, use npm to install the angular CLI (command line interface) with the command "npm install -g @angular/cli". Next, install the necessary modules by switching to the UI folder and running "npm install". The angular CLI handles building and running the front-end locally. If you run "ng serve -o" inside the UI project it will run the project and open a browser pointed at the running instance. While you keep this running it will watch the project files and automatically re-build when you make changes.
+
+
+
+
+
