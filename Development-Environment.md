@@ -43,7 +43,17 @@ The backend services run in AWS using the serverless framework.  This framework 
 ```
 npm install -g serverless
 npm install --save-dev serverless-sam
+```
+Now you should be able to launch and execute the lambda functions with the following:
+```
+sls sam export -o template.yml
+
+# one-off request from cmd line
 sam local invoke Hello <<< "{}"
+
+# launch endpoint and hit from browser, postman, or curl
+sam local start-api -d 5858
+curl -i -H "Accept: application/json" -H "Content-Type: application/json" -X GET http://127.0.0.1:3000/hello
 ```
 
 
