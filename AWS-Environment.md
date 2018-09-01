@@ -10,6 +10,6 @@ ng build --prod --aot
 ```
 This should create a dist folder that has the minified build. Now this command can be used to upload the build to our s3 bucket.
 ```
-aws s3 cp ./dist s3://website.imageland.us --recursive --acl public-read
+aws s3 cp ./dist/ui s3://website.imageland.us --recursive --acl public-read
 ```
 There is an s3-deploy.sh script in the root of the UI folder that runs this command.
