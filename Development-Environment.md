@@ -23,7 +23,7 @@ brew install python3
 # the next three commands fix an error installing python3 on high sierra+
 sudo chown -R $(whoami) $(brew --prefix)/*
 sudo install -d -o $(whoami) -g admin /usr/local/Frameworks
-brew link python
+brew link python3
 cat `export PATH="$(brew --prefix python)/libexec/bin:$PATH"` >> ~/.bash_profile
 source ~/.bash_profile
 curl "https://s3.amazonaws.com/aws-cli/awscli-bundle.zip" -o "awscli-bundle.zip"
