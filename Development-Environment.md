@@ -24,8 +24,9 @@ brew install python3
 sudo chown -R $(whoami) $(brew --prefix)/*
 sudo install -d -o $(whoami) -g admin /usr/local/Frameworks
 brew link python3
-cat `export PATH="$(brew --prefix python)/libexec/bin:$PATH"` >> ~/.bash_profile
+echo 'export PATH="$(brew --prefix python)/libexec/bin:$PATH"' >> ~/.bash_profile
 source ~/.bash_profile
+python --version
 curl "https://s3.amazonaws.com/aws-cli/awscli-bundle.zip" -o "awscli-bundle.zip"
 unzip awscli-bundle.zip
 sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
