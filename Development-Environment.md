@@ -19,5 +19,8 @@ The angular CLI handles building and running the front end. You will need to ins
 ## Serverless
 The backend services run in AWS using the serverless framework.  This framework can also run the services locally in a way that mimics how they run on AWS. To run the serverless infrastructure locally, follow this setup guide.
 
+```
+npm install -g serverless
+```
 
 
