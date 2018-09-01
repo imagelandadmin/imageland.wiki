@@ -38,7 +38,7 @@ sam --version
 ```
 
 ## Serverless
-The backend services run in AWS using the serverless framework.  This framework can also run the services locally in a way that mimics how they run on AWS. To run the serverless infrastructure locally, first install docker and verify by running `docker version` in a console. Probably should download postman as well.  Next run the commands below from within the imageland/lambda folder.
+The backend services run in AWS using the serverless framework.  This framework can also run the services locally in a way that mimics how they run on AWS. To run the serverless infrastructure locally, first install docker and verify by running `docker version` in a console. Probably should download postman as well.  Next run the commands below from within the imageland/lambda folder.  It'll probably take awhile the first time as it downloads the docker image and may timeout. But, it should succeed on subsequent invocations.
 
 ```
 npm install -g serverless
