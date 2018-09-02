@@ -1,4 +1,7 @@
-Tech Stack
+## Tech Stack v2
+
+
+## Tech Stack
 
 1. Angular 6 front end framework with SASS
 1. Material UI components
