@@ -7,7 +7,6 @@
 ## Tech Stack Back End
 1. AWS CloudFront content delivery over https
 1. AWS S3 to host static website content
-1. Serverless framework for infrastructure as code
 1. AWS Cognito user authentication w/ JWT (oauth with google/facebook)
 1. AWS Cognito federated identities w/ IAM policies for object ACLs around dynamodb tables
 1. AWS Lambda for OCR with Tesseract, triggered from s3 events
