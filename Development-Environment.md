@@ -14,9 +14,13 @@ For working on the front-end, I recommend installing visual studio code (not to 
 ## Angular CLI
 The angular CLI handles building and running the front end. You will need to install node.js on your machine. This comes with npm (node package manager).  Verify you have npm by running `npm -v` in your console.  Once that is done, use npm to install the angular CLI (command line interface) with the command `npm install -g @angular/cli`. Next, install the necessary modules by switching to the imageland folder and running `npm install`. The angular CLI handles building and running the front-end locally. If you run `ng serve -o` inside the project folder it will run the project and open a browser pointed at the running instance. While you keep this running it will watch the project files and automatically re-build when you make changes.
 
-## AWS CLI
-The AWS CLI had command line tools to interact with AWS.  Everyone should install this.  You'll need python 3 (you probably have python 2.7 on a mac which is a real pain in the ass).  Verify by running `python --version`.  If you need python3, install homebrew from the interwebs first and proceed with the commands below. Finally we configure it and install amplify.
+## Amplify CLI
+The Amplify CLI has command line tools to interact with AWS.  It is a node module, but I'm not sure if you need the python aws cli as well.  If so, you'll need python 3 (you probably have python 2.7 on a mac which is a real pain in the ass).  Verify by running `python --version`.  If you need python3, install homebrew from the interwebs first and proceed with the commands below.
 ```
+# note: try this first, you may not need the aws cli for using amplify... if it doesn't work, do the steps below to install the aws cli.
+npm install -g @aws-amplify/cli
+amplify configure
+
 brew install python3
 # the next three commands fix an error installing python3 on high sierra+
 sudo chown -R $(whoami) $(brew --prefix)/*
@@ -32,8 +36,4 @@ unzip awscli-bundle.zip
 sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
 aws --version
 aws configure
-
-# note: try this first, you may not need the aws cli for using amplify...
-npm install -g @aws-amplify/cli
-amplify configure
 ```
