@@ -12,7 +12,7 @@ We have a git monorepo in github.  These are some things you'll need to do in or
 For working on the front-end, I recommend installing visual studio code (not to be confused with visual studio).  This is a free general-purpose, light-weight text editor.  It has plugins for most things, and is particularly good for javascript, html, css, etc. Inside the app, add it to your PATH (google it for instructions).  Then you can open a terminal, change to the directory of the imageland repo.  In there run `code .` and it should open the project.  You'll also want to install the chrome extension to debug angular.  See: https://code.visualstudio.com/docs/nodejs/angular-tutorial
 
 ## Angular CLI
-The angular CLI handles building and running the front end. You will need to install node.js on your machine. This comes with npm (node package manager).  Verify you have npm by running `npm -v` in your console.  Once that is done, use npm to install the angular CLI (command line interface) with the command `npm install -g @angular/cli`. Next, install the necessary modules by switching to the UI folder and running `npm install`. The angular CLI handles building and running the front-end locally. If you run `ng serve -o` inside the UI project it will run the project and open a browser pointed at the running instance. While you keep this running it will watch the project files and automatically re-build when you make changes.
+The angular CLI handles building and running the front end. You will need to install node.js on your machine. This comes with npm (node package manager).  Verify you have npm by running `npm -v` in your console.  Once that is done, use npm to install the angular CLI (command line interface) with the command `npm install -g @angular/cli`. Next, install the necessary modules by switching to the imageland folder and running `npm install`. The angular CLI handles building and running the front-end locally. If you run `ng serve -o` inside the project folder it will run the project and open a browser pointed at the running instance. While you keep this running it will watch the project files and automatically re-build when you make changes.
 
 ## AWS CLI
 The AWS CLI had command line tools to interact with AWS.  Everyone should install this.  You'll need python 3 (you probably have python 2.7 on a mac which is a real pain in the ass).  Verify by running `python --version`.  If you need python3, install homebrew from the interwebs first and proceed with the commands below. Finally we configure it and install amplify.
@@ -32,6 +32,8 @@ unzip awscli-bundle.zip
 sudo ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
 aws --version
 aws configure
+
+# note: try this first, you may not need the aws cli for using amplify...
 npm install -g @aws-amplify/cli
 amplify configure
 ```
