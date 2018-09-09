@@ -1,0 +1,4 @@
+- Instrument: A document filed of record in a county courthouse that affects (or purports to affect) record title of a particular tract of land.
+- Book, Page: The identifying information for an instrument filed of record in the office of a County Clerk.
+- Image: A digital file corresponding to a particular book and page number.
+- Image Set: The collection of images that makes up the chain of title for a particular section. 
