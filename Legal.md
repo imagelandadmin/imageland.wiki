@@ -1,0 +1,3 @@
+- Legal issues related to ImageLand
+- Ownership of Images
+- 
