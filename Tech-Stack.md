@@ -13,8 +13,7 @@
 1. AWS Lambda function to run OCR through Google vision
 1. AWS comprehend to classify documents and provide semantic search
 1. AWS S3 object storage (images, ocr output, linked within dynamodb table)
-1. AWS Elastic Search (indexed document searching)
-1. Kibana dashboard for building reports based on data in elastic search (could be used for billing as well)
+1. AWS Elastic Search (indexed document searching) (comes with kibana)
 1. AWS DynamoDB for persistence
 
 
